@@ -1,57 +1,37 @@
-# CLI Currency Converter 💱
+# Currency conversion exercise
 
-A simple **TypeScript-based Command Line Interface (CLI) tool** that allows you to convert amounts between different currencies interactively using **Inquirer.js**.
+Convert sample amounts between currencies in a terminal.
 
----
+[![CI](https://github.com/Sohail-AI-Architect/cli_currency_conveter/actions/workflows/ci.yml/badge.svg)](https://github.com/Sohail-AI-Architect/cli_currency_conveter/actions/workflows/ci.yml) ![TypeScript](https://img.shields.io/badge/TypeScript-155e75?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-374151?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-166534)
 
-## 📌 Features
-- Convert amounts between multiple currencies.
-- Simple and user-friendly CLI interface.
-- Built using **TypeScript** and **Inquirer**.
-- Lightweight and fast.
+[Check runs](https://github.com/Sohail-AI-Architect/cli_currency_conveter/actions) · [Report an issue](https://github.com/Sohail-AI-Architect/cli_currency_conveter/issues)
 
----
+## How it works
 
-## 📦 Installation
+The prompt selects a source, destination and amount. A table of fixed example rates determines the result.
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/your-username/cli_currency_converter.git
-   cd cli_currency_converter
+## Run locally
 
+Use Node.js 24 and npm.
 
-Install dependencies:
-
-npm install
-
-
-Compile TypeScript (optional if using ts-node):
-
-tsc
-
-▶️ Usage
-
-Run the project with:
-
-npx ts-node index.ts
-
-
-or if compiled:
-
+~~~sh
+git clone https://github.com/Sohail-AI-Architect/cli_currency_conveter.git
+cd cli_currency_conveter
+npm ci --ignore-scripts
 node index.js
+~~~
 
-🛠 Dependencies
+The rates are illustrative. They do not refresh from a market feed.
 
-Inquirer
- – For interactive CLI prompts.
+No environment keys are required for this example.
 
-TypeScript
- – For type-safe coding.
+## Verify changes
 
-👩‍💻 Author
+~~~sh
+npm ci --ignore-scripts
+node --check index.js
+~~~
 
-Developed by Your Name 🚀
+## Attribution
 
-📜 License
-
-This project is licensed under the MIT License.
+The package credits Syeda Shanzay as the author.
